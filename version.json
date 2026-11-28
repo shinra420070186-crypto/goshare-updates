@@ -1,14 +1,14 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.29/GO-Share.apk",
-  "apkSha256": "737e92d6d1359fa10a259f0b019723c089afb67d52bde5ba8bd9558454e6d7dd",
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.30/GO-Share.apk",
+  "apkSha256": "de219d1a5e7b3678247a7821c2572931eede2aace7699707351453627f324dc0",
   "apkSize": 1545118,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.29/v28-to-v29.patch",
-    "sha256": "e39f5653ea5f204f08aa762f4bee68b877f93fd669be1cfae1c485be471c5fb3",
-    "size": 1222604,
-    "baseCode": 28
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.30/v29-to-v30.patch",
+    "sha256": "fbe5562abb6efb3cafd5de43b53c2b6a20b8fd7abc97f680b0ab74c34b5e0505",
+    "size": 1207713,
+    "baseCode": 29
   },
-  "notes": "Reliability: a dropped connection mid-transfer now reconnects and continues by itself (up to 5 attempts) instead of failing the send; stalled lanes time out instead of hanging; the CPU stays awake during transfers; a receiver without enough free space declines at the start instead of failing mid-transfer."
+  "notes": "v1.0.30 \u2014 99% stall fix: the receiver now replies 'verified' before copying the file into Downloads, so the sender no longer waits ~20 s at 99% on slow-storage phones (browser uploads decoupled the same way)."
 }
