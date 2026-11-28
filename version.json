@@ -1,14 +1,14 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.25",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.25/GO-Share.apk",
-  "apkSha256": "eae35048203e78908c8cd5c4fcee9d1ed906547190cf1b05230e4604bdb45da2",
-  "apkSize": 1536926,
+  "versionCode": 26,
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.26/GO-Share.apk",
+  "apkSha256": "6f804c3cea155b8bff2cc9404ee599303756dc4e7091ba4061ab5564e2dcb53e",
+  "apkSize": 1541022,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.25/v24-to-v25.patch",
-    "sha256": "d86395a77102fb756839a5d9e2fc636b9baaebc72c11ff1f33745787fca1a64d",
-    "size": 1212107,
-    "baseCode": 24
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.26/v25-to-v26.patch",
+    "sha256": "df23965114bed0b27d42121fa060178d27ca2b5ec19603e482c360a9b6e2b1ce",
+    "size": 1210030,
+    "baseCode": 25
   },
-  "notes": "Receiver hotspot now attempts the 5 GHz band on Android 13+ for full-speed transfers, with automatic fallback to the standard hotspot start if the phone refuses. Join, gate, resume unchanged."
+  "notes": ""
 }
