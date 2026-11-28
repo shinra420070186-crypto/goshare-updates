@@ -1,14 +1,14 @@
 {
-  "versionCode": 34,
-  "versionName": "1.0.34",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.34/GO-Share.apk",
-  "apkSha256": "90f4d686d048178900c2dc6ab6e53ae1fdfc2cde8efe8ce206751207d50ba47e",
-  "apkSize": 1733475,
+  "versionCode": 35,
+  "versionName": "1.0.35",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.35/GO-Share.apk",
+  "apkSha256": "9175cd9685beaa75a0df6a5dbac372e12c96162517c9d329955c3e765b6ae80e",
+  "apkSize": 1946551,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.34/v33-to-v34.patch",
-    "sha256": "8d27c17c4c1d124cadf6be6fd1cb33718941947ea9db991a821ce04bbbe8e92f",
-    "size": 1225130,
-    "baseCode": 33
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.35/v34-to-v35.patch",
+    "sha256": "deb40566f9f58806c07fa8e4dfe06834db6aa6941b1d739692181129edb2e654",
+    "size": 1421667,
+    "baseCode": 34
   },
-  "notes": "New Editorial design: oversized GO/SHARE type over a sharp black cat banner on Home, numbered action rows, sharp popups and sheets throughout, and an editorial browser page. The transfer ring is unchanged."
+  "notes": "Second character: the husky joins the cat \u2014 pick either in Profile; avatars swap everywhere (Home, Receive, Profile). Videos unchanged."
 }
