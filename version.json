@@ -1,14 +1,14 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.33",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.33/GO-Share.apk",
-  "apkSha256": "5091678383ef3d8b03e344caae5caffb526e9628f8c4ea45bc3f0551431dc20f",
-  "apkSize": 1729379,
+  "versionCode": 34,
+  "versionName": "1.0.34",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.34/GO-Share.apk",
+  "apkSha256": "90f4d686d048178900c2dc6ab6e53ae1fdfc2cde8efe8ce206751207d50ba47e",
+  "apkSize": 1733475,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.33/v32-to-v33.patch",
-    "sha256": "cf540fd6bfd59098941ee02c7afb23ff6220d16c80a42be7fa05876b7d05a854",
-    "size": 1187612,
-    "baseCode": 32
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.34/v33-to-v34.patch",
+    "sha256": "8d27c17c4c1d124cadf6be6fd1cb33718941947ea9db991a821ce04bbbe8e92f",
+    "size": 1225130,
+    "baseCode": 33
   },
-  "notes": "Transfer ring redesign: the video disc now fills the progress ring (arc on the disc's edge, no gap), and the percentage + live speed sit above the ring instead of over the video."
+  "notes": "New Editorial design: oversized GO/SHARE type over a sharp black cat banner on Home, numbered action rows, sharp popups and sheets throughout, and an editorial browser page. The transfer ring is unchanged."
 }
