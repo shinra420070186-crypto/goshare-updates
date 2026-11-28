@@ -1,14 +1,14 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.30",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.30/GO-Share.apk",
-  "apkSha256": "de219d1a5e7b3678247a7821c2572931eede2aace7699707351453627f324dc0",
-  "apkSize": 1545118,
+  "versionCode": 31,
+  "versionName": "1.0.31",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.31/GO-Share.apk",
+  "apkSha256": "4e6ec473721df07302fe5dae97ac2fac6076d616cad714b1a0bd6bc345e9c729",
+  "apkSize": 1553310,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.30/v29-to-v30.patch",
-    "sha256": "fbe5562abb6efb3cafd5de43b53c2b6a20b8fd7abc97f680b0ab74c34b5e0505",
-    "size": 1207713,
-    "baseCode": 29
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.31/v30-to-v31.patch",
+    "sha256": "ca297dfef4c450014460d7591966c7f2c0c462be5b133c3c2140ebbd6e2a9cf1",
+    "size": 1228306,
+    "baseCode": 30
   },
-  "notes": "v1.0.30 \u2014 99% stall fix: the receiver now replies 'verified' before copying the file into Downloads, so the sender no longer waits ~20 s at 99% on slow-storage phones (browser uploads decoupled the same way)."
+  "notes": "Failed sends now stay on the transfer screen with Retry and Cancel \u2014 Cancel also deletes the partial files on the other phone. Fresh large files send on 4 lanes (A/B test). Live speed is smoothed over ~2 seconds, so the speed and time-remaining hold steady."
 }
