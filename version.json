@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.32",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.32/GO-Share.apk",
-  "apkSha256": "acc397f4d0548f166e62c949ac1d41a7dfedeb0039961404f4ca8a473f94cb77",
+  "versionCode": 33,
+  "versionName": "1.0.33",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.33/GO-Share.apk",
+  "apkSha256": "5091678383ef3d8b03e344caae5caffb526e9628f8c4ea45bc3f0551431dc20f",
   "apkSize": 1729379,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.32/v31-to-v32.patch",
-    "sha256": "5fc9364f48816028a047c2fe97fa09973544fa2394a660bc75daa97884a24322",
-    "size": 1716679,
-    "baseCode": 31
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.33/v32-to-v33.patch",
+    "sha256": "cf540fd6bfd59098941ee02c7afb23ff6220d16c80a42be7fa05876b7d05a854",
+    "size": 1187612,
+    "baseCode": 32
   },
-  "notes": "Cat wiring: the ginger cat replaces the blob-bot \u2014 working cat in the sending ring, idle cat loop on Home + receiving ring, cat avatar everywhere; bot clips retired."
+  "notes": "Transfer ring redesign: the video disc now fills the progress ring (arc on the disc's edge, no gap), and the percentage + live speed sit above the ring instead of over the video."
 }
