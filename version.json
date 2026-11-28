@@ -1,14 +1,14 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.27",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.27/GO-Share.apk",
-  "apkSha256": "047521c73f01360b28e7bbbbe21aa9ee8e2a65a285fda963fda8b268f58a0707",
+  "versionCode": 28,
+  "versionName": "1.0.28",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.28/GO-Share.apk",
+  "apkSha256": "aaed34d696acbcea7ba23e5ee9c4f1ce689cb7ee888b360b277d622eb01cb80a",
   "apkSize": 1541022,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.27/v26-to-v27.patch",
-    "sha256": "55553a401ea10c28261dfc925e041acce722e199abe33d4190fef07149c71177",
-    "size": 1213472,
-    "baseCode": 26
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.28/v27-to-v28.patch",
+    "sha256": "9baa8a3ef55fd291ef8bd10d9a273e8f7d0c9e67cca86df7f5619de3e5fae9ee",
+    "size": 1211142,
+    "baseCode": 27
   },
-  "notes": "5 GHz hotspot: channel pinned to 36 (non-DFS, 80 MHz block) with band-only and plain fallbacks \u2014 fixes speed bouncing from DFS channel slides"
+  "notes": "Max-speed engine (GS04): per-file parallel lanes scale with file size (up to 8 streams), 4 MB socket buffers, resume keeps working across the upgrade \u2014 GS03 records resume seamlessly; both phones must be on 1.0.28 to transfer."
 }
