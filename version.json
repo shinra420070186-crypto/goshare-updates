@@ -1,14 +1,14 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.31",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.31/GO-Share.apk",
-  "apkSha256": "4e6ec473721df07302fe5dae97ac2fac6076d616cad714b1a0bd6bc345e9c729",
-  "apkSize": 1553310,
+  "versionCode": 32,
+  "versionName": "1.0.32",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.32/GO-Share.apk",
+  "apkSha256": "acc397f4d0548f166e62c949ac1d41a7dfedeb0039961404f4ca8a473f94cb77",
+  "apkSize": 1729379,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.31/v30-to-v31.patch",
-    "sha256": "ca297dfef4c450014460d7591966c7f2c0c462be5b133c3c2140ebbd6e2a9cf1",
-    "size": 1228306,
-    "baseCode": 30
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.32/v31-to-v32.patch",
+    "sha256": "5fc9364f48816028a047c2fe97fa09973544fa2394a660bc75daa97884a24322",
+    "size": 1716679,
+    "baseCode": 31
   },
-  "notes": "Failed sends now stay on the transfer screen with Retry and Cancel \u2014 Cancel also deletes the partial files on the other phone. Fresh large files send on 4 lanes (A/B test). Live speed is smoothed over ~2 seconds, so the speed and time-remaining hold steady."
+  "notes": "Cat wiring: the ginger cat replaces the blob-bot \u2014 working cat in the sending ring, idle cat loop on Home + receiving ring, cat avatar everywhere; bot clips retired."
 }
