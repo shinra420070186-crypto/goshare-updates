@@ -1,14 +1,14 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.35",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.35/GO-Share.apk",
-  "apkSha256": "9175cd9685beaa75a0df6a5dbac372e12c96162517c9d329955c3e765b6ae80e",
+  "versionCode": 36,
+  "versionName": "1.0.36",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.36/GO-Share.apk",
+  "apkSha256": "ed734c2069f9605606f2cf20e2ab30baed3aad7c4839244b8e9da198d3772f3e",
   "apkSize": 1946551,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.35/v34-to-v35.patch",
-    "sha256": "deb40566f9f58806c07fa8e4dfe06834db6aa6941b1d739692181129edb2e654",
-    "size": 1421667,
-    "baseCode": 34
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.36/v35-to-v36.patch",
+    "sha256": "0a496aa67f575bb21f511697072fd40599a7bed64ba466aff3ed0935574fbd2f",
+    "size": 1198674,
+    "baseCode": 35
   },
-  "notes": "Second character: the husky joins the cat \u2014 pick either in Profile; avatars swap everywhere (Home, Receive, Profile). Videos unchanged."
+  "notes": "Home fills the screen: the cat stage now expands to the full height between the rule and the action rows \u2014 no more dead space, and the whole cat is in frame. Nothing else changes."
 }
