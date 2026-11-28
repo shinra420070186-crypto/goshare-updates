@@ -1,14 +1,14 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.28/GO-Share.apk",
-  "apkSha256": "aaed34d696acbcea7ba23e5ee9c4f1ce689cb7ee888b360b277d622eb01cb80a",
-  "apkSize": 1541022,
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.29/GO-Share.apk",
+  "apkSha256": "737e92d6d1359fa10a259f0b019723c089afb67d52bde5ba8bd9558454e6d7dd",
+  "apkSize": 1545118,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.28/v27-to-v28.patch",
-    "sha256": "9baa8a3ef55fd291ef8bd10d9a273e8f7d0c9e67cca86df7f5619de3e5fae9ee",
-    "size": 1211142,
-    "baseCode": 27
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.29/v28-to-v29.patch",
+    "sha256": "e39f5653ea5f204f08aa762f4bee68b877f93fd669be1cfae1c485be471c5fb3",
+    "size": 1222604,
+    "baseCode": 28
   },
-  "notes": "Max-speed engine (GS04): per-file parallel lanes scale with file size (up to 8 streams), 4 MB socket buffers, resume keeps working across the upgrade \u2014 GS03 records resume seamlessly; both phones must be on 1.0.28 to transfer."
+  "notes": "Reliability: a dropped connection mid-transfer now reconnects and continues by itself (up to 5 attempts) instead of failing the send; stalled lanes time out instead of hanging; the CPU stays awake during transfers; a receiver without enough free space declines at the start instead of failing mid-transfer."
 }
