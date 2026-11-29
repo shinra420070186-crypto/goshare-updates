@@ -1,14 +1,14 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.38",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.38/GO-Share.apk",
-  "apkSha256": "929b7e10a84d3b5080214af1fde652811ae124d2c3e0d861af9e980829f3bd16",
-  "apkSize": 4732488,
+  "versionCode": 39,
+  "versionName": "1.0.39",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.39/GO-Share.apk",
+  "apkSha256": "f6dd001df2e308664889d9085d89422f82db199388eac0bdfa4f04505155f359",
+  "apkSize": 4720200,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.38/v37-to-v38.patch",
-    "sha256": "eea84fd1f5ce4a5feebfbf9d11c5616957a2d90dffc74a6ee19e6e0b8fb7adfe",
-    "size": 3243471,
-    "baseCode": 37
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.39/v38-to-v39.patch",
+    "sha256": "ea1e5593a9f924e4831ca120b0ee8fbb192d8a4aa1b3caf9c8985744a8fcbfd5",
+    "size": 1474579,
+    "baseCode": 38
   },
-  "notes": "Theme-split mascots: white clips + white avatar bakes in light mode, black in dark. Home and the transfer ring blend into the clip's ground colour \u2014 no more box."
+  "notes": "New cat idle in light mode, full-width Home stage, per-character blend"
 }
