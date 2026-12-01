@@ -1,14 +1,14 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.40",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.40/GO-Share.apk",
-  "apkSha256": "2921c5c656aec38ac5e5ac0ad2d82d065bb000e1191806c7a4156fbabc374414",
+  "versionCode": 41,
+  "versionName": "1.0.41",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.41/GO-Share.apk",
+  "apkSha256": "f1681871ecf65ce163bb2afdf2a3c1644f4e6c93a7d5a64e6295fb70a903a0d3",
   "apkSize": 4720200,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.40/v39-to-v40.patch",
-    "sha256": "dcfad6a46f9dcaf5dea8595e11d3863e6d06dcf4409d6dfc846ea09106b8ec15",
-    "size": 1228142,
-    "baseCode": 39
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.41/v40-to-v41.patch",
+    "sha256": "c1ffc0bece0c50bc952b52b9c7f7ddfd258c3cd95f2a795835a54ed4d52cb220",
+    "size": 1203987,
+    "baseCode": 40
   },
-  "notes": "The update + receive popups and the gate sheet are back in the design you approved: centred rounded cards, the mascot breaking out of the top, chunky pill buttons. Everything else is unchanged."
+  "notes": "The receive prompt now says 'Wants to send you \u2026' with the file count and total size in the title \u2014 the duplicate total line underneath is gone. Nothing else changes."
 }
