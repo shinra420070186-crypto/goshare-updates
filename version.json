@@ -1,14 +1,14 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.41",
-  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.41/GO-Share.apk",
-  "apkSha256": "f1681871ecf65ce163bb2afdf2a3c1644f4e6c93a7d5a64e6295fb70a903a0d3",
-  "apkSize": 4720200,
+  "versionCode": 42,
+  "versionName": "1.0.42",
+  "apkUrl": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.42/GO-Share.apk",
+  "apkSha256": "7514ca11d18dad0e72843b747b26d716206adc6b29383bc729e171bc80d1a3eb",
+  "apkSize": 4724296,
   "patch": {
-    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.41/v40-to-v41.patch",
-    "sha256": "c1ffc0bece0c50bc952b52b9c7f7ddfd258c3cd95f2a795835a54ed4d52cb220",
-    "size": 1203987,
-    "baseCode": 40
+    "url": "https://github.com/shinra420070186-crypto/goshare-updates/releases/download/v1.0.42/v41-to-v42.patch",
+    "sha256": "8c0a056cb161a869a5f8532b12b8e9cc64ac0f538bd0a064263fdb1c97d4558a",
+    "size": 1229676,
+    "baseCode": 41
   },
-  "notes": "The receive prompt now says 'Wants to send you \u2026' with the file count and total size in the title \u2014 the duplicate total line underneath is gone. Nothing else changes."
+  "notes": "The transfer ring is now one piece with the video \u2014 a thick rim that fills around the disc's own edge, over a soft shadow and sheen. Browser mode is now a QR-only screen: the camera closes and only the code to scan shows until you go back."
 }
